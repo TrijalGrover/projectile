@@ -28,5 +28,4 @@ uis.InputBegan:Connect(function(input: InputObject, gp: boolean)
 	if input.UserInputType == Enum.UserInputType.MouseButton1 then
 		newProjectile()
 	end
-	if input.KeyCode == Enum.KeyCode.E then  end
 end)
