@@ -22,8 +22,6 @@ This project was developed using the Roblox API, which provides a 3D rendering e
 
 Projectile motion is the curved path that an object follows when gravity is the only force acting upon it, assuming air resistance is negligible.
 
-![diagram](/images/projectile_diagram.svg)
-
 A projectile's initial velocity vector, $\vec{u}$, can be resolved into its rectangular components along the horizontal and vertical. The magnitude of these components are $u_{x}$ and $u_{y}$, respectively.
 
 Where:
@@ -33,3 +31,6 @@ u_x = |\vec{u}|\cos\theta
 \qquad
 u_y = |\vec{u}|\sin\theta
 $$
+
+
+![diagram](/images/projectile_diagram.svg)
