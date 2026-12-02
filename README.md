@@ -63,13 +63,13 @@ $$
 
 ### Collisions and Rebounds
 
-The velocity of a body changes when it collides with a fixed surface, resulting in it rebounding off the surface after the collision. If we assume an ideal elastic collision, in which no energy is lost, the rebound velocity can be calculated using the following formula:
+The velocity of a body changes when it collides with a fixed surface, resulting in it rebounding off the surface after the collision. If we assume an ideal elastic collision, in which no energy is lost, the rebound velocity $\vec{v}_{rebound}$ can be calculated using the following formula:
 
 $$
 \vec{v}_{rebound} = \vec{v} - 2(\vec{v}\cdot \vec{n})\vec{n}
 $$
 
-where $\vec{n}$ is a unit vector representing the normal to the surface at the point of impact.
+where $\vec{v}$ is the velocity before impact and $\vec{n}$ is a unit vector representing the normal to the surface at the point of impact.
 
 > [!NOTE]
 > In the actual program, the rebound velocity is multiplied by a scalar of $0.85$ to simulate restitution. <br>
