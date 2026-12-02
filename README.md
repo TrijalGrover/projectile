@@ -38,7 +38,7 @@ This can be proved using the kinematic equations; using $\boxed{s = ut + frac{1}
 
 $$
 x = u\cos\theta\cdot t 
-/qquad
+\qquad
 y = u\sin\theta\cdot t - frac{1}{2}gt^{2}
 $$
 
