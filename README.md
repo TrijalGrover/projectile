@@ -27,7 +27,7 @@ A projectile's initial velocity vector, $\vec{u}$, can be resolved into its rect
 Where:
 
 $$
-u_x = \vec{u}\cos\theta
+u_x = \|vec{u}|\cos\theta
 \qquad
-u_y = u\sin\theta
+u_y = \|vec{u}|\sin\theta
 $$
