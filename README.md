@@ -91,7 +91,7 @@ $$
 \vec{x}_{new} = \vec{x}_{old} + \vec{v}_{new} \Delta t
 $$
 
-In the program, this is expressed as:
+In Luau, this is expressed as:
 
 ```luau
 v += gravity * dt
