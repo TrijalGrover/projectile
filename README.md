@@ -19,5 +19,4 @@ This project simulates projectile motion in Luau using kinematics and vector mat
 ### Projectile Motion
 
 Projectile motion is the curved path that an object follows when gravity is the only force acting upon it, assuming air resistance is negligible.
-
 ![diagram](/images/projectile_diagram.svg)
