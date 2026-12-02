@@ -39,7 +39,7 @@ This can be proved using the kinematic equations; using $\boxed{s = ut + frac{1}
 $$
 x = (u\cos\theta)t 
 \qquad
-y = (u\sin\theta)t - frac{1}{2}gt^{2}
+y = (u\sin\theta)t - \frac{1}{2}gt^{2}
 $$
 
 Rearranging, we get
