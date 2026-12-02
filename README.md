@@ -77,7 +77,13 @@ where $\vec{v}$ is the velocity before impact and $\vec{n}$ is a unit vector rep
 
 ### Numerical Implementation
 
-A projectile's motion can be simulated using semi-implicit Euler integration, in which its velocity and position are updated each frame according to the elapsed time $\Delta t$.
+A projectile's motion can be simulated by using semi-implicit Euler integration, in which its velocity and position are updated each frame according to the elapsed time $\Delta t$.
+
+Mathematically,
+
+$$
+\vec{v_{new}} = \vec{v_{old}} + \vec{g} \Delta t
+$$
 
 ## Demonstration
 
