@@ -72,7 +72,7 @@ $$
 where $\vec{n}$ is a unit vector representing the normal to the surface at the point of impact.
 
 > [!NOTE]
-> In the actual program, the rebound velocity is multiplied by a scalar $0.85$ to simulate energy loss during collisions. <br>
+> In the actual program, the rebound velocity is multiplied by a scalar $0.85$ to simulate restitution. <br>
 > In reality, some kinetic energy is always lost in a collision. This can be in the form of heat, sound or even deformation.
 
 ---
