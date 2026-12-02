@@ -42,7 +42,7 @@ x = (u\cos\theta)t
 y = (u\sin\theta)t - \frac{1}{2}gt^{2}
 $$
 
-Rearranging, we get
+In the second expression, the acceleration is taken to be $-g$ since it retards the vertical velocity $u\sin\theta$. Rearranging, the first equation, we get
 
 $$
 t = frac{x}{u\cos\theta}
