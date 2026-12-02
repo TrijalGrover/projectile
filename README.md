@@ -36,7 +36,7 @@ The projectile also follows a parabolic path due to gravitational acceleration. 
 
 This can be proved using the kinematic equations.
 
-We know $\box{v = u + at}$
+We know $\boxed{v = u + at}$
 
 <p align="center">
   <img src="images/diagram.png" alt="diagram">
