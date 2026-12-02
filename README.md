@@ -32,5 +32,4 @@ u_x = |\vec{u}|\cos\theta
 u_y = |\vec{u}|\sin\theta
 $$
 
-
 ![diagram](/images/projectile_diagram.svg)
