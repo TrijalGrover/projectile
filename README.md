@@ -88,6 +88,10 @@ where $\vec{v}$ is the velocity before impact and $\vec{n}$ is a unit vector rep
 
 ### Collisions and Rebounds
 
+<p align="center">
+  <img src="images/gif2.gif" alt="gif">
+</p>
+
 ---
 
 ### Projectile Trajectories
