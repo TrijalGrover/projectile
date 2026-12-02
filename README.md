@@ -45,11 +45,11 @@ The motion of a projectile can be described using the kinematic equations, which
 For a constant acceleration $\vec{a}$, the final velocity $\vec{v}$ after some time $t$ is:
 
 $$
-\vec{v}$ = \vec{u} +  \vec{a}t
+\vec{v} = \vec{u} +  \vec{a}t
 $$
 
 Also, the displacement after that time $t$ is:
 
 $$
-\vec{s}$ = \vec{u}t +  \frac{1}{2}\vec{a}t^{2}
+\vec{s} = \vec{u}t +  \frac{1}{2}\vec{a}t^{2}
 $$
