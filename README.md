@@ -91,3 +91,7 @@ where $\vec{v}$ is the velocity before impact and $\vec{n}$ is a unit vector rep
 ---
 
 ### Projectile Trajectories
+
+<p align="center">
+  <img src="images/gif3.gif" alt="gif">
+</p>
