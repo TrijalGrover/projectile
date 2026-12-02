@@ -48,7 +48,7 @@ $$
 \vec{v} = \vec{u} +  \vec{a}t
 $$
 
-Also, the displacement after that time $t$ is:
+Also, the displacement $\vec{s}$ after that time $t$ is:
 
 $$
 \vec{s} = \vec{u}t +  \frac{1}{2}\vec{a}t^{2}
