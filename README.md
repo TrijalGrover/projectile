@@ -37,11 +37,16 @@ The projectile also follows a parabolic path due to gravitational acceleration. 
 This can be proved using the kinematic equations; using $\boxed{s = ut + frac{1}{2}at^{2}}$ on both the horizontal and vertical axes, we can get the following expressions:
 
 $$
-x = u\cos\theta\cdot t
-\qquad \text{Rearranging, we get}
-t = frac{x}{u\cos\theta}
+x = u\cos\theta\cdot t 
+/qquad
+y = u\sin\theta\cdot t - frac{1}{2}gt^{2}
 $$
 
+Rearranging, we get
+
+$$
+t = frac{x}{u\cos\theta}
+$$
 
 <p align="center">
   <img src="images/diagram.png" alt="diagram">
