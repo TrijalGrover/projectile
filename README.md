@@ -82,11 +82,11 @@ A projectile's motion can be simulated by using semi-implicit Euler integration,
 Mathematically, this is expressed as:
 
 $$
-\vec{v_{new}} = \vec{v_{old}} + \vec{g} \Delta t
+\vec{v}_{new} = \vec{v}_{old} + \vec{g} \Delta t
 $$
 
 $$
-\vec{x_{new}} = \vec{x_{old}} + \vec{v_{new}} \Delta t
+\vec{x}_{new} = \vec{x}_{old} + \vec{v}_{new} \Delta t
 $$
 
 ## Demonstration
