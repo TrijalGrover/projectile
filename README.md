@@ -32,4 +32,6 @@ u_x = |\vec{u}|\cos\theta
 u_y = |\vec{u}|\sin\theta
 $$
 
-![diagram](/images/diagram.png)
+<p align="center">
+  <img src="images/diagram.png" alt="diagram">
+</p>
