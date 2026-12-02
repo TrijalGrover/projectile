@@ -38,6 +38,9 @@ The projectile also follows a parabolic path due to gravitational acceleration. 
   <img src="images/diagram.png" alt="diagram">
 </p>
 
+> [!NOTE]
+> In reality, air resistance is always present and has an influence on the motion of a projectile.
+
 ---
 
 ### Kinematic Equations
@@ -60,10 +63,13 @@ $$
 
 ### Collisions and Rebounds
 
-The velocity of a body changes when it collides with a fixed surfac, resulting in it rebounding off the surface after the collision. If we assume an ideal elastic collision, in which no energy is lost, the rebound velocity can be calculated using the following formula:
+The velocity of a body changes when it collides with a fixed surface, resulting in it rebounding off the surface after the collision. If we assume an ideal elastic collision, in which no energy is lost, the rebound velocity can be calculated using the following formula:
 
 $$
-\vec{v}_{reflected} = \vec{v} - 2(\vec{v}\cdot \vec{n})\vec{n}
+\vec{v}_{rebound} = \vec{v} - 2(\vec{v}\cdot \vec{n})\vec{n}
 $$
 
-where $\vec{n}$ is a vector representing the normal to the point of impact.
+where $\vec{n}$ is a unit vector representing the normal to the surface at the point of impact.
+
+> [!NOTE]
+> In the actual program, the rebound velocity is multiplied by a scalar $0.85$ to simulate restitution, i.e., $\boxed{\vec{v}_{rebound} = \vec{v} - 2(\vec{v}\cdot \vec{n})\vec{n} * 0.85}
