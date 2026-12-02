@@ -77,7 +77,7 @@ where $\vec{v}$ is the velocity before impact and $\vec{n}$ is a unit vector rep
 
 ### Numerical Implementation
 
-We already know the kinematic equations, $\boxed{\vec{v} = \vec{u} +  \vec{a}t}$ and $\boxed{\vec{s} = \vec{u}t + \frac{1}{2}\vec{a}t^{2}}$.
+A projectile's motion can be simulated using semi-implicit Euler integration, in which its velocity and position are updated each frame according to the elapsed time $\Delta t$.
 
 ## Demonstration
 
