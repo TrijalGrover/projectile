@@ -53,5 +53,17 @@ $$
 Also, the displacement $\vec{s}$ after that time $t$ is:
 
 $$
-\vec{s} = \vec{u}t +  \frac{1}{2}\vec{a}t^{2}
+\vec{s} = \vec{u}t + \frac{1}{2}\vec{a}t^{2}
 $$
+
+---
+
+### Collisions and Rebounds
+
+The velocity of a body changes when it collides with a fixed surfac, resulting in it rebounding off the surface after the collision. If we assume an ideal elastic collision, in which no energy is lost, the rebound velocity can be calculated using the following formula:
+
+$$
+\vec{v}_{reflected} = \vec{v} - 2(\vec{v}\cdot \vec{n})\vec{n}
+$$
+
+where $\vec{n}$ is a vector representing the normal to the point of impact.
