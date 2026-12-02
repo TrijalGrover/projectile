@@ -77,4 +77,12 @@ where $\vec{v}$ is the velocity before impact and $\vec{n}$ is a unit vector rep
 
 ## Demonstration
 
+### General Projectile Motion
 
+---
+
+### Collisions and Rebounds
+
+---
+
+### Projectile Trajectories
