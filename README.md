@@ -13,3 +13,9 @@ This project simulates projectile motion in Luau using kinematics and vector mat
 - Collision detection using raycasting
 - Rebounds with a simplified restitution model
 - Projectile creation, tracking and removal
+
+## Theory
+
+### Projectile Motion
+
+Projectile motion is the curved path that an object follows when gravity is the only force acting upon it, assuming air resistance is negligible.
