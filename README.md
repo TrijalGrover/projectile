@@ -24,6 +24,8 @@ Projectile motion is the curved path that an object follows when gravity is the 
 
 A projectile's initial velocity vector $\vec{u}$ can be resolved into its rectangular components along the horizontal and vertical axes. The magnitudes of these components are $u_{x}$ and $u_{y}$, respectively.
 
+The projectile follows a parabolic path  due to gravitational acceleration. The horizontal component of its velocity remains constant, while the vertical component changes over time due to gravity. As a result, the direction of the projectile's velocity vector changes, resulting in a curved path.
+
 Where:
 
 $$
