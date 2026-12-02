@@ -34,20 +34,6 @@ $$
 
 The projectile also follows a parabolic path due to gravitational acceleration. The horizontal component of its velocity remains constant, while the vertical component changes over time due to gravity. As a result, the direction of the projectile's velocity vector changes, resulting in a curved path.
 
-This can be proved using the kinematic equations; using $\boxed{s = ut + frac{1}{2}at^{2}}$ on both the horizontal and vertical axes, we can get the following expressions:
-
-$$
-x = (u\cos\theta)t 
-\qquad
-y = (u\sin\theta)t - \frac{1}{2}gt^{2}
-$$
-
-In the second expression, the acceleration is taken to be $-g$ since it retards the vertical velocity $u\sin\theta$. Rearranging, the first equation, we get
-
-$$
-t = frac{x}{u\cos\theta}
-$$
-
 <p align="center">
   <img src="images/diagram.png" alt="diagram">
 </p>
