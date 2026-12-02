@@ -6,6 +6,8 @@ A Luau program that simulates projectile motion.
 
 This project simulates projectile motion in Luau using kinematics and vector mathematics. It includes gravity, rebounds from collisions and a simplified model of restitution.
 
+This project was developed using the Roblox API, which provides a 3D rendering engine to view the simulation.
+
 ## Features
 
 - Projectile motion simulation using kinematics and vector mathematics
