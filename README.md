@@ -75,6 +75,8 @@ where $\vec{v}$ is the velocity before impact and $\vec{n}$ is a unit vector rep
 > In the actual program, the rebound velocity is multiplied by a scalar of $0.85$ to simulate simplified restitution. <br>
 > In reality, most collisions tend to be inelastic, in which some kinetic energy is converted into other forms of energy, such as heat, sound or deformation.
 
+---
+
 ### Numerical Implementation
 
 A projectile's motion can be simulated by using semi-implicit Euler integration, in which its velocity and position are updated each frame according to the elapsed time $\Delta t$.
@@ -88,6 +90,13 @@ $$
 $$
 \vec{x}_{new} = \vec{x}_{old} + \vec{v}_{new} \Delta t
 $$
+
+In the program, this is expressed as:
+
+```luau
+v += gravity * dt
+x += v * dt
+```
 
 ## Demonstration
 
