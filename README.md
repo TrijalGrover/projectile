@@ -32,7 +32,7 @@ u_x = |\vec{u}|\cos\theta
 u_y = |\vec{u}|\sin\theta
 $$
 
-The projectile follows a parabolic path  due to gravitational acceleration. The horizontal component of its velocity remains constant, while the vertical component changes over time due to gravity. As a result, the direction of the projectile's velocity vector changes, resulting in a curved path.
+The projectile also follows a parabolic path due to gravitational acceleration. The horizontal component of its velocity remains constant, while the vertical component changes over time due to gravity. As a result, the direction of the projectile's velocity vector changes, resulting in a curved path.
 
 <p align="center">
   <img src="images/diagram.png" alt="diagram">
