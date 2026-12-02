@@ -24,4 +24,4 @@ Projectile motion is the curved path that an object follows when gravity is the 
 
 A projectile's initial velocity vector, $\vec{u}$, can be resolved into its rectangular components along the horizontal and vertical. The magnitude of these components are $u_{x}$ and $u_{y}$ respectively.
 
-Where $u_{x} = \(u_x = |\vec{u}|\cos\theta\)$
+Where $u_{x} = \sin\theta$
