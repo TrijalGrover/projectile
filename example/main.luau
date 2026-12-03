@@ -12,7 +12,7 @@ local function newProjectile()
 	local params = projectiles.newParams()
 	params.position = camera.CFrame.Position + camera.CFrame.LookVector * 4
 	params.direction = camera.CFrame.LookVector
-	params.velocity = 40
+	params.velocity = 50
 	
 	projectiles.new(params)
 end
